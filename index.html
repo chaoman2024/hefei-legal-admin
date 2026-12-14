@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/favicon-180.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#1A3A6E" />
+    <title>合肥法务区管理平台</title>
+    <style>
+      html, body, #app { height: 100%; margin: 0; padding: 0; }
+      body { font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif; background: #f0f2f5; color: #1f2937; }
+      /* 启动加载占位,避免白屏 */
+      #app::before {
+        content: "合肥法务区管理平台加载中..."; display: flex; align-items: center; justify-content: center;
+        height: 100%; color: #1A3A6E; font-size: 14px; letter-spacing: 1px;
+      }
+      #app:not(:empty)::before { display: none; }
+    </style>
+  </head>
+  <body>
+    <div id="app"></div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
