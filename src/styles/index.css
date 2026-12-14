@@ -1,0 +1,101 @@
+/* 全局变量 */
+:root {
+  --legal-primary: #1A3A6E;
+  --legal-primary-dark: #142D58;
+  --legal-primary-light: #2d5ba0;
+  --legal-gold: #C9A84C;
+  --legal-gold-light: #dbc178;
+  --legal-bg: #eef1f6;
+  --legal-card: #ffffff;
+  --legal-border: #e6e9f0;
+  --legal-sidebar-w: 220px;
+  --legal-sidebar-w-collapsed: 64px;
+  --legal-header-h: 64px;
+  --legal-tabs-h: 42px;
+  --legal-radius: 10px;
+  --legal-shadow: 0 2px 8px rgba(26,58,110,0.06);
+  --legal-shadow-hover: 0 6px 18px rgba(26,58,110,0.12);
+}
+
+* { box-sizing: border-box; }
+
+html, body, #app { height: 100%; margin: 0; padding: 0; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", "Helvetica Neue", sans-serif;
+  background: var(--legal-bg);
+  color: #1f2937;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+a { color: var(--legal-primary); text-decoration: none; }
+a:hover { color: var(--legal-gold); }
+
+/* 通用工具类 */
+.flex { display: flex; }
+.flex-1 { flex: 1; }
+.flex-center { display: flex; align-items: center; justify-content: center; }
+.flex-between { display: flex; align-items: center; justify-content: space-between; }
+.text-muted { color: #6b7280; }
+.text-gold { color: var(--legal-gold); }
+.text-primary { color: var(--legal-primary); }
+
+/* 滚动条 */
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-thumb { background: #c3ccdb; border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: #94a3b8; }
+::-webkit-scrollbar-track { background: transparent; }
+
+/* 页面通用容器 */
+.legal-page {
+  padding: 20px;
+  min-height: 100%;
+}
+.legal-card {
+  background: var(--legal-card);
+  border-radius: var(--legal-radius);
+  padding: 18px;
+  box-shadow: var(--legal-shadow);
+  border: 1px solid rgba(26,58,110,0.04);
+}
+
+/* 驾驶舱数据卡(工作台/统计概览复用) */
+.dash-card {
+  position: relative;
+  background: var(--legal-card);
+  border-radius: var(--legal-radius);
+  padding: 22px 24px;
+  box-shadow: var(--legal-shadow);
+  overflow: hidden;
+  transition: box-shadow 0.2s, transform 0.2s;
+}
+.dash-card:hover { box-shadow: var(--legal-shadow-hover); transform: translateY(-2px); }
+.dash-card::before {
+  content: ''; position: absolute; left: 0; top: 0; bottom: 0; width: 4px;
+  background: linear-gradient(180deg, var(--legal-primary), var(--legal-primary-light));
+}
+.dash-card.gold::before { background: linear-gradient(180deg, var(--legal-gold), var(--legal-gold-light)); }
+
+/* ===== Element 表格驾驶舱化 ===== */
+.el-table {
+  border-radius: 8px;
+}
+.el-table th.el-table__cell {
+  background: #f4f6fa !important;
+  color: #1f2937;
+  font-weight: 600;
+  height: 48px;
+}
+.el-table td.el-table__cell { padding: 10px 0; }
+.el-table__row:hover > td.el-table__cell {
+  background: #f0f5ff !important;
+}
+.el-table--striped .el-table__row--striped td.el-table__cell {
+  background: #fafbfd !important;
+}
+
+/* 分页区右对齐留白 */
+.el-pagination { padding: 4px 0; }
+
+/* 卡片化弹性间距 */
+.section-gap { margin-bottom: 16px; }

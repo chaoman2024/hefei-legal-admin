@@ -1,0 +1,50 @@
+/* Element Plus 主题覆盖:对齐小程序色板(深蓝 #1A3A6E + 金色 #C9A84C) */
+:root {
+  /* 主色 */
+  --el-color-primary: #1A3A6E;
+  --el-color-primary-light-3: #4A6491;
+  --el-color-primary-light-5: #7A8FB3;
+  --el-color-primary-light-7: #B5C2D5;
+  --el-color-primary-light-8: #D2DAE5;
+  --el-color-primary-light-9: #E8ECF1;
+  --el-color-primary-dark-2: #142D58;
+
+  /* 辅助色:金色用于提示/装饰 */
+  --el-color-warning: #C9A84C;
+  --el-color-warning-light-3: #DBC178;
+  --el-color-warning-light-5: #E6D2A0;
+  --el-color-warning-light-7: #F1E4C7;
+  --el-color-warning-light-9: #FBF6E9;
+
+  /* 文字 */
+  --el-text-color-primary: #1f2937;
+  --el-text-color-regular: #4b5563;
+  --el-text-color-secondary: #6b7280;
+  --el-text-color-placeholder: #9ca3af;
+
+  /* 边框 */
+  --el-border-color: #e5e7eb;
+  --el-border-color-light: #f0f2f5;
+  --el-border-color-lighter: #f5f7fa;
+
+  /* 背景 */
+  --el-bg-color: #ffffff;
+  --el-bg-color-page: #f0f2f5;
+}
+
+/* 菜单专项主题:暗色侧栏更稳重 */
+.el-menu--vertical.legal-sidebar-menu {
+  --el-menu-bg-color: #1A3A6E;
+  --el-menu-text-color: #cbd5e1;
+  --el-menu-hover-bg-color: #142D58;
+  --el-menu-hover-text-color: #ffffff;
+  --el-menu-active-color: #C9A84C;
+  border-right: none;
+}
+
+/* 表格头部稍重一点的灰色 */
+.el-table th.el-table__cell {
+  background: #f8fafc !important;
+  color: #1f2937;
+  font-weight: 600;
+}
